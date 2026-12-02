@@ -1,0 +1,26 @@
+{
+  "name": "Magic Maze Solo",
+  "short_name": "Magic Maze",
+  "description": "Assistente para jogar Magic Maze no modo solo.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#061a2b",
+  "theme_color": "#061a2b",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
